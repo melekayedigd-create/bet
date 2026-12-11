@@ -1,0 +1,24 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "mortis.auto-deco",
+	"name": "auto deco 2.1",
+	"version": "v2.1.0",
+	"developer": "Mortis SK",
+	"description": "Quick decoration presets for your levels.",
+	"tags": ["editor", "utility"],
+	"resources": {
+		"sprites": [
+			"resources/images/*.png"
+		],
+		"files": [
+			"resources/sounds/*.ogg",
+			"resources/sounds/*.mp3"
+		]
+	}
+}
